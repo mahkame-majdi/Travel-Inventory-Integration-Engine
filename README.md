@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Travel Inventory & Integration Engine
 A specialized technical solution designed for the tourism industry to manage real-time travel inventory, simulate booking operations, and handle data synchronization between front-end interfaces and back-end infrastructures.
 
@@ -47,3 +48,6 @@ Developed by Mahkame Majdi
 
 
 Bridging Tourism Management and Technical Implementation.
+=======
+# Travel-Inventory-Integration-Engine
+>>>>>>> origin/main
