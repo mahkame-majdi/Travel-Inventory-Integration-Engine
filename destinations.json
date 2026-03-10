@@ -1,0 +1,35 @@
+[
+  {
+    "id": 101,
+    "title": "Berlin Tech Architecture Tour",
+    "category": "Urban",
+    "price": 45,
+    "currency": "EUR",
+    "availability": 12,
+    "rating": 4.8,
+    "description": "Exploration of modern sustainable architecture in Berlin's Mitte.",
+    "isIntegrated": true
+  },
+  {
+    "id": 102,
+    "title": "Black Forest Hiking Experience",
+    "category": "Nature",
+    "price": 85,
+    "currency": "EUR",
+    "availability": 0,
+    "rating": 4.9,
+    "description": "Full-day guided hiking tour in the heart of Schwarzwald.",
+    "isIntegrated": true
+  },
+  {
+    "id": 103,
+    "title": "Munich Historical Center Walk",
+    "category": "History",
+    "price": 30,
+    "currency": "EUR",
+    "availability": 25,
+    "rating": 4.5,
+    "description": "A deep dive into the historical landmarks of Munich.",
+    "isIntegrated": false
+  }
+]

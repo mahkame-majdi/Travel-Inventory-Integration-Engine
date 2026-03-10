@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourism Inventory Dashboard</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background: #f4f4f4; }
+        #tour-container { display: flex; gap: 20px; flex-wrap: wrap; }
+        .tour-card { background: white; padding: 15px; border-radius: 8px; border: 1px solid #ddd; width: 250px; }
+        .sold-out { color: red; font-weight: bold; }
+        .available { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Tourism Tech Operations Dashboard</h1>
+    <div class="filter-section" style="margin-bottom: 20px;">
+        <button onclick="filterByCategory('All')">All Tours</button>
+        <button onclick="filterByCategory('Urban')">Urban</button>
+        <button onclick="filterByCategory('Nature')">Nature</button>
+        <button onclick="filterByCategory('History')">History</button>
+     </div>
+    <div id="tour-container">
+    <p>Loading system data...</p>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
